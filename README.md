@@ -1,5 +1,7 @@
 # Sovereign Moonshot
 
+> No public deployment was found for this repository.
+
 The moonshot of the tribal nations. A chamber, not a newsletter.
 
 This app is **Sovereign Moonshot**: doctrine, Shield, ninety-day plan, Voice Chamber, and a daily abundance report.
